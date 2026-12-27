@@ -1,0 +1,7 @@
+experiment,rebuild_all,seconds,rebuilt,reused,full_rebuild_s,saved_s,saved_%
+E1 · first build,True,10.62,9,0,14.75,0.0,0.0
+E2 · no change,False,0.88,0,9,14.75,13.87,94.0
+E3 · +5 brands in training data,False,8.73,6,3,14.75,6.02,40.8
+E4 · Random Forest 300 trees,False,11.36,2,7,14.75,3.39,23.0
+E5 · new CSV with 2019-20 cars,False,15.3,9,0,14.75,0.0,0.0
+E6 · full rebuild,True,14.75,9,0,14.75,0.0,0.0

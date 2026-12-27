@@ -1,0 +1,36 @@
+{
+  "ingest": {},
+  "clean": {},
+  "eda": {},
+  "leaderboard": {},
+  "model_input": {
+    "brands": [
+      "Maruti",
+      "Hyundai",
+      "Mahindra",
+      "Tata",
+      "Honda",
+      "Toyota",
+      "Ford",
+      "Renault",
+      "Volkswagen",
+      "Chevrolet"
+    ],
+    "test_size": 0.2
+  },
+  "dt": {
+    "max_depth": 12,
+    "min_samples_leaf": 3
+  },
+  "rf": {
+    "n_estimators": 300,
+    "max_depth": 20
+  },
+  "linear": {
+    "alpha": 1.0
+  },
+  "knn": {
+    "n_neighbors": 8,
+    "weights": "distance"
+  }
+}
